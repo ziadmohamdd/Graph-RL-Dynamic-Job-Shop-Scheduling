@@ -80,6 +80,19 @@ python -m pytest -q tests          # simulator / validator unit tests
 The **principal experiment** is the 10x10 main test suite (`--suites main`) comparing
 GNN-PPO with all baselines over 5 seeds.
 
+### Live demo (seconds, no training needed)
+
+```bash
+python scripts/demo.py                  # 20 new disrupted shops: all rules vs trained models (~7 s)
+python scripts/demo.py --seed 7         # another 20 shops (any seed 0-300)
+python scripts/demo.py --watch          # follow the agent's decisions on one shop (~5 s)
+python scripts/demo.py --gantt          # draw rule vs GNN-PPO schedules (~8 s)
+python scripts/demo.py --instance ft06  # public benchmark with known optimum (~5 s)
+python scripts/demo.py --train          # short live PPO training in a temp folder (~40 s)
+```
+
+Demo shops use seeds that training, validation and the reported test suites never use.
+
 ## 5. Methods
 
 | Key | Name in results | Description |

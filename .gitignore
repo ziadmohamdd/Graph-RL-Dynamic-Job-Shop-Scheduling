@@ -24,3 +24,6 @@ RUNNING.lock
 Thumbs.db
 .vscode/
 .idea/
+
+# Output of scripts/demo.py --gantt
+results/demo_gantt.png
